@@ -52,6 +52,7 @@ The supplied notebook loads the trained neural networks on the CPU by default. P
 ## Citation
 
 If you use FaultNet or the materials in this archive, please cite the associated FaultNet publication and this Zenodo record.
+
 Hu, Y. H., & Beroza, G. C. (2026, 08). FaultNet: Deep Learning Reconstruction of Three-Dimensional Fault Geometry from Earthquake Hypocenters. Poster Presentation at 2026 SCEC Annual Meeting.
 
 Hu, Y., & Beroza, G. (2026). FaultNet: Inferring Complex Fault Structures from Earthquake Hypocenter Distributions [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.22837108
