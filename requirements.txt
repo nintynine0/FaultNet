@@ -1,0 +1,14 @@
+torch
+numpy
+scipy
+pandas
+scikit-learn
+matplotlib
+plotly
+tqdm
+colorcet
+scikit-image
+shapely
+trimesh
+rtree
+jupyter
