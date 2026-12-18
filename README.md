@@ -59,7 +59,7 @@ Hu, Y., & Beroza, G. (2026). FaultNet: Inferring Complex Fault Structures from E
 
 ## Acknowledgments
 
-This work was supported by the U.S. Department of Energy, Office of Science, Basic Energy Sciences (Award No. DE-SC0026319).
+This work was supported by the Department of Energy (Basic Energy Sciences; Award Number DE-SC0026319) and the Statewide California Earthquake Center (Contribution No.15688). SCEC is funded by NSF Cooperative Agreement EAR-2225216 and USGS Cooperative Agreement G26AC00077.
 
 ## License
 
